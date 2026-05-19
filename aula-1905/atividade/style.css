@@ -1,0 +1,20 @@
+body{
+    background-color: #39445c;
+    color: #ffffff;
+    padding: 0;
+    margin: 0;
+}
+.cabecalho{
+    background-color: #5c393e;
+    margin: 0;
+}
+h1{
+    margin: 0;
+    text-align: center;
+}
+h2{
+    text-align: right;
+}
+p{
+    text-align: justify;
+}
